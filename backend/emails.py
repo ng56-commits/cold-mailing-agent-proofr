@@ -218,6 +218,16 @@ def violations(body, facts, extra_allowed=()):
     return sorted(set(bad))
 
 
+_INST = re.compile(r"\b(?:IIITDM|IIIT|IIT|IIM|NIT|BITS)\b")
+
+
+def institute_violations(body, profile, shared):
+    """An institute name may only appear if it is the user's own college or real shared ground.
+    Stops 'IIT Kurnool' when the founder's IIT was in the facts."""
+    ok = set(_INST.findall((profile.get("college") or "") + " " + " ".join(shared)))
+    return sorted({t for t in _INST.findall(body) if t not in ok})
+
+
 # ---------- template fallback (cannot invent anything) ----------
 def template_email(profile, startup, founder, shared, facts):
     first = founder["name"].split()[0] if founder else None
@@ -264,6 +274,7 @@ def generate(profile, startup, founder):
             out = None
         if out:
             bad = violations(out["body"], facts, extra_allowed)
+            bad = bad + institute_violations(out["body"], profile, shared)
             if not bad:
                 out["body"] = clean_body(out["body"], user_name)
                 return out, facts, "llm"

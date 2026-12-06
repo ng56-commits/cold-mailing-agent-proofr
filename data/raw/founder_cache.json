@@ -1,0 +1,74 @@
+{
+  "Pratyush Kumar||Sarvam AI": {
+    "college": "IIT Bombay",
+    "past_companies": [
+      "Microsoft Research",
+      "IBM Research",
+      "AI4Bharat",
+      "One Fourth Labs",
+      "PadhAI"
+    ],
+    "skills": [],
+    "interests": []
+  },
+  "Ganesh Gopalan||Gnani AI": {
+    "college": null,
+    "past_companies": [
+      "IBM",
+      "Texas Instruments"
+    ],
+    "skills": [
+      "voice-first conversational AI",
+      "speech recognition",
+      "speech-to-speech models"
+    ],
+    "interests": []
+  },
+  "Ankush Sabharwal||CoRover AI": {
+    "college": "Jammu University",
+    "past_companies": [
+      "Wipro",
+      "Finastra",
+      "Altisource"
+    ],
+    "skills": [],
+    "interests": [
+      "conversational AI",
+      "AI platforms",
+      "organisations such as IRCTC and LIC"
+    ]
+  },
+  "Gaurav Agarwal||Raga AI": {
+    "college": "IIT Kanpur",
+    "past_companies": [
+      "Texas Instruments",
+      "Motorola",
+      "NVIDIA",
+      "Ola",
+      "Ola Electric"
+    ],
+    "skills": [
+      "Electrical Engineering",
+      "Autonomous Driving Software",
+      "Software Product",
+      "Engineering",
+      "AI"
+    ],
+    "interests": []
+  },
+  "Nikunj Bajaj||TrueFoundry": {
+    "college": "IIT Kharagpur",
+    "past_companies": [
+      "Reflektion",
+      "Meta",
+      "EntHire"
+    ],
+    "skills": [
+      "machine learning",
+      "AI model building",
+      "recruitment platform development",
+      "platform for deploying and governing ML and GenAI applications"
+    ],
+    "interests": []
+  }
+}

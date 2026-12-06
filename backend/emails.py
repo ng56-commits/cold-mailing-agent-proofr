@@ -35,7 +35,6 @@ router = APIRouter()
 
 from dotenv import load_dotenv
 load_dotenv()
-
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:3b")
 STATUSES = ["draft", "contacted", "replied", "meeting_set", "completed"]
@@ -229,13 +228,17 @@ def template_email(profile, startup, founder, shared, facts):
         intro += f", studying {profile['degree']} at {profile['college']}"
     intro += "."
     lines = [greet, "", intro]
-    projects = [f[len("I built "):] for f in facts if f.startswith("I built ")]
+    projects = [f[len("I built "):].split(":")[0].strip()
+                for f in facts if f.startswith("I built ")]
+    para = []
     if projects:
-        lines.append(f"Recently I built {projects[0].rstrip('.')}.")
+        para.append(f"Recently I built {projects[0]}.")
     if shared:
-        lines.append(shared[0] + ".")
+        para.append(shared[0] + ".")
     if startup.get("one_liner"):
-        lines.append(f"I'm interested in {startup['name']} ({startup['one_liner'].rstrip('.')}).")
+        para.append(f"I came across {startup['name']} ({startup['one_liner'].rstrip('.')}).")
+    if para:
+        lines += ["", " ".join(para)]
     lines += [
         "",
         "Would you be open to a short chat, or could you point me to the right person "
@@ -295,6 +298,11 @@ def create_draft(req: DraftReq):
         s = c.execute("SELECT * FROM startups WHERE id=?", (req.startup_id,)).fetchone()
         if not s:
             raise HTTPException(404, "Startup not found.")
+        existing = c.execute(
+            "SELECT * FROM outreach WHERE startup_id=? AND status='draft' ORDER BY id DESC LIMIT 1",
+            (req.startup_id,)).fetchone()
+        if existing:  # one draft per startup; delete it to redraft
+            return _row(existing)
         f = None
         if req.founder_id:
             f = c.execute("SELECT * FROM founders WHERE id=? AND startup_id=?",

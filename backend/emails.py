@@ -33,6 +33,9 @@ from backend.matching import (
 
 router = APIRouter()
 
+from dotenv import load_dotenv
+load_dotenv()
+
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:3b")
 STATUSES = ["draft", "contacted", "replied", "meeting_set", "completed"]

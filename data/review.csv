@@ -1,0 +1,122 @@
+id,name,category,city,is_hiring,one_liner
+1,Clear,SaaS,"Bengaluru, KA, India",0,"Fintech SaaS platform for invoices, taxes, wealth management & credit."
+2,Drip Capital,AI/ML,"MH, India",1,Digital trade finance and B2B commerce company
+3,OneFin,SaaS,"Bengaluru, KA, India",1,Shopify for Financial Services
+4,AlgoSurg Inc,AI/ML,"MH, India",0,Surgical AI for medical device companies: Patient scan to robot-ready…
+5,Helloverify,AI/ML,"Noida, UP, India",1,Helloverify is a background screening platform (Checkr for India).  
+6,Leena AI,DevTools/Infra,"New York City, NY, USA",1,We at Leena AI build a virtual assistant that answers employee's…
+7,Edyst,SaaS,"Hyderabad, Telangana, India",0,Edyst is a peer-to-peer online learning platform where students learn…
+8,Exly,SaaS,"New Delhi, DL, India",0,"One stop shop for creators to launch, manage & grow their knowledge…"
+9,Dockup,DevTools/Infra,"Bengaluru, KA, India",0,On demand ephemeral environments to run manual and automated tests.
+10,Vahan,AI/ML,"Bengaluru, KA, India",1,AI recruiter for India's massive blue-collar workforce
+11,Zeo Route Planner,SaaS,"San Francisco, CA, USA",0,Route Optimisation platform for SMB in delivery & home services.
+12,Hiration,SaaS,"New Delhi, DL, India",0,We help job seekers quickly create resumes that get 2X more interviews
+13,Anatomic,AI/ML,"Gurugram, HR, India",0,Real-world healthcare data for medical AI
+14,Volopay,SaaS,"Bengaluru, KA, India",0,Brex for South East Asia - Corporate cards & automated payments.
+15,Cradle,SaaS,"Bengaluru, KA, India",0,B2B payments network in India
+16,WareIQ,DevTools/Infra,"Bengaluru, KA, India",0,Amazon-prime like logistics for eCommerce companies in India
+17,Decentro,SaaS,"Bengaluru, KA, India",0,API Platform for Banking Integrations (Plaid for India and APAC)
+18,"MedPiper Technologies, Inc",DevTools/Infra,"Bengaluru, KA, India",0,Insurance and risk infrastructure for businesses
+19,Zuddl,SaaS,"San Francisco, CA, USA",1,Zuddl is a modular platform for events and webinars that helps event…
+20,RocketSDR,AI/ML,"Bengaluru, KA, India",1,AI Native Sales Outreach Platform
+21,Flux Auto,AI Automation,"Bengaluru, KA, India",0,Physical AI for Warehouses and Factories
+22,Weekday,AI/ML,"Bengaluru, KA, India",1,AI recruiter that runs outbound sourcing campaigns to find top talent
+23,Pragmatic Leaders (Ankai Inc),AI/ML,"Gurugram, HR, India",0,"AI-powered Corporate Training: Faster, Smarter, and More Effective"
+24,CashBook,SaaS,"Bengaluru, KA, India",0,Ramp for Indian Businesses - UPI Wallets for Employee Expenses
+25,Kodo,SaaS,"MH, India",1,Corporate card & spend management platform for Indian startups
+26,GimBooks,SaaS,"Raipur, CT, India",0,GimBooks makes Bookkeeping Easy for small business owners
+27,Codingal,DevTools/Infra,"Bengaluru, KA, India",1,Leading online after-school for kids & teens to learn AI & coding
+28,ZOKO,SaaS,"Bengaluru, KA, India",0,Better Business on WhatsApp
+29,Reclaim Protocol,DevTools/Infra,"Hyderabad, Telangana, India",0,"Education, Employment, Loyalty verification. Global & Compliant."
+30,BusinessOnBot,SaaS,"Bengaluru, KA, India",1,Automated user acquisition & selling on WhatsApp for businesses
+31,Karbon Card,SaaS,"Bengaluru, KA, India",0,Corporate Card solution for Indian businesses
+32,Koshex,DevTools/Infra,"Bengaluru, KA, India",0,Automating wealth creation for 400M Indian millennials
+33,Coulomb AI,AI/ML,"Bengaluru, KA, India",1,Battery Observability Platform for Electric Vehicles
+34,SalaryBook,SaaS,"Bengaluru, KA, India",0,"Mobile first solution for Payroll, employee & expense management"
+35,Rivia.AI,DevTools/Infra,"Bengaluru, KA, India",1,Interactive Product Demos
+36,Advantage Club,SaaS,"Gurugram, HR, India",0,Global platform for employee engagement with rewards&flexible benefits
+37,Swipe,AI/ML,"Hyderabad, Telangana, India",0,Super AI Accountant for SMBs
+38,Neodocs,AI/ML,"MH, India",1,Instant lab tests on your smartphone
+39,AppX,SaaS,"New Delhi, DL, India",0,AppX helps social media creators launch their own mobile apps.
+40,SalaryBox,SaaS,"Gurugram, HR, India",0,Gusto for India
+41,Spark Studio,GenAI/LLM,"Bengaluru, KA, India",0,The most magical personal Voice-Led AI English Learning Buddy for Kids
+42,Writesonic,SaaS,"New Delhi, DL, India",0,Track & Boost Your Brand’s Visibility in AI Search
+43,Apollo,SaaS,"Bengaluru, KA, India",1, Payments & Loyalty Infrastructure 
+44,InferEdge,AI/ML,"MH, India",1,AI solutions for investment firms under a forward deployed model
+45,MySivi,AI/ML,"Bengaluru, KA, India",0,MySivi - AI English Speaking Practice App
+46,Fieldproxy,AI/ML,"Chennai, TN, India",0,AI-native field service software built around how you work
+47,RDash,AI/ML,"Gurugram, HR, India",0,AI Powered Construction Management Software
+48,RedBrick AI,AI/ML,"Claymont, DE, USA",0,Rapid medical data annotation
+49,SALT,SaaS,"Bengaluru, KA, India",0,B2B Cross-Border Payment & Compliance Platform
+50,SpadeWorks,AI/ML,"Hyderabad, Telangana, India",0,AI agents that turn every call into revenue for trade businesses
+51,Kaagaz,SaaS,"Gurugram, HR, India",0,'Office' Suite for Mobile-first Businesses in India
+52,Better Opinions,AI/ML,"Bengaluru, KA, India",0,Prediction market of India
+53,Craze,AI/ML,"Mumbai, MH, India",0,The AI video platform where creatives make something people watch
+54,EthosX,DevTools/Infra,"Claymont, DE, USA",0,The protocol for derivatives on blockchains
+55,Raven,AI/ML,"Bengaluru, KA, India",0,AI Assistants for Manufacturing Operations
+56,Gullak Money,DevTools/Infra,"Bengaluru, KA, India",0,Gullak automates savings & invests these in gold
+57,Slidely AI,DevTools/Infra,"Bengaluru, KA, India",0,"AI for professional PowerPoint presentations, available in PowerPoint"
+58,100x,GenAI/LLM,"Bengaluru, KA, India",0,"Create, Share, and Monetize AI Agents"
+59,Peoplebox.ai,AI/ML,"Bengaluru, KA, India",0,"AI talent platform to hire, manage, and grow your people "
+60,Maya Labs,GenAI/LLM,"Bengaluru, KA, India",0,Building self-programming machines
+61,CompUp,SaaS,"Bengaluru, KA, India",0,Building a compensation graph to help companies optimise people spend
+62,PrimeVault,SaaS,"Bengaluru, KA, India",1,Infrastructure powering stablecoin and digital finance
+63,Sculpt,AI/ML,"Pune, MH, India",0,Process Optimization AI for Precision Manufacturing
+64,FlatX,SaaS,"Bengaluru, KA, India",0,AI-Powered Rental Platform for Urban Renters
+65,Landeed,AI/ML,"Hyderabad, Telangana, India",1,"Landeed is India’s digital infrastructure for property intelligence,…"
+66,Cone,SaaS,"Hyderabad, Telangana, India",0,Work operating system for professional service businesses
+67,DrDroid,DevTools/Infra,"Bengaluru, KA, India",0,Your best friend in production.
+68,Floworks,GenAI/LLM,"Bengaluru, KA, India",0,Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA
+69,ShortLoop,AI/ML,"Bengaluru, KA, India",1,Phone AI that Captures Every Dealership Revenue Opportunity
+70,SuperKalam,AI/ML,"Bengaluru, KA, India",1,AI-Powered Super Mentor for Test Prep
+71,Clueso,GenAI/LLM,"Bengaluru, KA, India",0,Create beautiful videos & docs for any product or process in minutes
+72,Retape,AI/ML,"Bengaluru, KA, India",0,AI Operating System for Debt Settlement
+73,SuperAPI,DevTools/Infra,"Bengaluru, KA, India",0,Programmable API gateway that makes APIs cacheable
+74,CORE,DevTools/Infra,"Bengaluru, KA, India",0,Your AI butler that understands you really well and proactively acts…
+75,Infinity,SaaS,"Bengaluru, KA, India",1,Business banking for cross-border SMBs & Startups
+76,Solari AI,DevTools/Infra,"Mumbai, MH, India",0,Gives non-technical team members agents that work right out of the box
+77,xPay,SaaS,"Bengaluru, KA, India",1,"International Billing Ops, Sales Tax and Payments for SaaS businesses"
+78,SureBright,SaaS,"New Delhi, DL, India",1,Apple Care-like warranty program for every retailer 
+79,Rowboat Labs,AI/ML,"Bengaluru, KA, India",0,Open-source AI coworker with memory 
+80,Optifye.ai,AI/ML,"New Delhi, DL, India",1,AI cameras for workforce monitoring 
+81,Frekil,AI/ML,"Bengaluru, KA, India",0,RWE Generation in minutes
+82,Bolna AI,AI/ML,"Bengaluru, KA, India",1,Voice AI to enable India's next billion
+83,Redapto,AI/ML,"Bengaluru, KA, India",0,Intelligence that moves the world
+84,Efficient Computation Inc.,AI/ML,"Bengaluru, KA, India",0,building principled reinforcement learning environments
+85,RamAIn,AI/ML,"Bengaluru, KA, India",1,RamAIn - AI Employees with a computer to perform business tasks just…
+86,Cardboard,AI/ML,"Bengaluru, KA, India",1,AI video editor (raw footage into finished videos)
+87,Ressl AI,AI/ML,"Bengaluru, KA, India",0,"Train, eval and build autonomous agents"
+88,Lab0,AI Automation,"Bengaluru, KA, India",1,Agent harness for ERP implementations
+89,Waybill,SaaS,"Bengaluru, KA, India",0,Agentic procurement & inventory for deep tech teams.
+90,Adalat AI,AI/ML,"Bengaluru, KA, India",1,"AI OS transforming courts, accelerating justice"
+91,Kailash Labs,AI/ML,"Bengaluru, KA, India",0,A factory for small and specialized video reasoning models
+92,Sarvam AI,AI/ML,"Bengaluru, Karnataka, India",0,India-focused foundation models and generative AI products
+93,QpiAI,AI/ML,"Bengaluru, Karnataka, India",0,AI and quantum computing technology
+94,Gnani AI,AI/ML,"Bengaluru, Karnataka, India",0,Voice AI and conversational automation
+95,CoRover AI,AI/ML,"Bengaluru, Karnataka, India",0,Conversational AI and virtual assistant platform
+96,LimeChat,AI Automation,"Bengaluru, Karnataka, India",0,AI customer support and conversational commerce platform
+97,Raga AI,DevTools/Infra,"Bengaluru, Karnataka, India",0,"Testing, evaluation and quality platform for AI systems"
+98,Kombai,DevTools/Infra,"Pune, Maharashtra, India",0,AI tools that convert designs into frontend code
+99,Scalenut,GenAI/LLM,"Delhi NCR, India",0,AI-powered content research and SEO platform
+100,Frammer AI,GenAI/LLM,"Delhi NCR, India",0,AI-powered video editing and content repurposing
+101,Goodmeetings,AI/ML,"Bengaluru, Karnataka, India",0,AI meeting assistant and conversation intelligence
+102,Superjoin,SaaS,"Bengaluru, Karnataka, India",0,Data integration and spreadsheet automation platform
+103,Arrowhead,AI/ML,"Bengaluru, Karnataka, India",0,Voice AI and conversational agent technology
+104,OrbitShift,AI/ML,"Bengaluru, Karnataka, India",0,AI-powered sales intelligence and prospect research
+105,OnFinance AI,AI/ML,"Bengaluru, Karnataka, India",0,AI copilots and automation for financial services
+106,Clodura AI,SaaS,"Pune, Maharashtra, India",0,B2B sales intelligence and lead generation platform
+107,Upliance AI,AI/ML,"Bengaluru, Karnataka, India",0,AI-enabled smart kitchen products and cooking assistant
+108,Segmind,DevTools/Infra,"Bengaluru, Karnataka, India",0,Generative AI model APIs and deployment infrastructure
+109,Hypergro AI,GenAI/LLM,"Bengaluru, Karnataka, India",0,AI-powered video advertising and marketing content
+110,Unscript AI,GenAI/LLM,"Bengaluru, Karnataka, India",0,AI video generation and personalised video platform
+111,Expertia AI,AI/ML,"Bengaluru, Karnataka, India",0,AI recruitment and talent-matching platform
+112,QuickReply AI,AI Automation,"Delhi NCR, India",0,WhatsApp marketing and customer engagement automation
+113,Dubverse,GenAI/LLM,"Delhi NCR, India",0,"AI dubbing, translation and subtitle generation"
+114,Devnagri,AI/ML,"Delhi NCR, India",0,AI-assisted translation and language localisation platform
+115,Vitra AI,GenAI/LLM,"Bengaluru, Karnataka, India",0,AI video translation and localisation platform
+116,Quash,DevTools/Infra,"Bengaluru, Karnataka, India",0,AI-assisted software testing and bug detection
+117,Jarvislabs,DevTools/Infra,"Coimbatore, Tamil Nadu, India",0,GPU cloud infrastructure for machine learning workloads
+118,DhiWise,DevTools/Infra,"Surat, Gujarat, India",0,Developer tools for app development and code generation
+119,Atomicwork,SaaS,"Bengaluru, Karnataka, India",0,AI-powered enterprise service management software
+120,Neysa,DevTools/Infra,"Mumbai, Maharashtra, India",0,AI infrastructure and GPU cloud platform
+121,TrueFoundry,DevTools/Infra,"Bengaluru, Karnataka, India",0,Platform for deploying and managing AI/ML workloads

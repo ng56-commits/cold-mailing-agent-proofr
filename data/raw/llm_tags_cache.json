@@ -1,0 +1,527 @@
+{
+  "cleartax": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Fintech SaaS platform"
+  },
+  "drip-capital": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI native, predictive underwriting and automation"
+  },
+  "bulk-mro-industrial-supply": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS-based platform for global trade"
+  },
+  "onefin": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "APIs and lending tech stack"
+  },
+  "algosurg-inc": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is surgical AI software"
+  },
+  "helloverify": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven background screening technology"
+  },
+  "leena-ai": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Leena AI focuses on developing and managing virtual assistants for enterprises."
+  },
+  "edyst": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Edyst provides a software platform for online learning and employability services."
+  },
+  "exly": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Built as a SaaS platform for knowledge businesses"
+  },
+  "dockup": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevOps tools and environment management"
+  },
+  "vahan": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI recruitment for blue-collar workforce"
+  },
+  "urbankisaan": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is AI foundation models and infrastructure"
+  },
+  "farmtheory": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Marketplace and B2B SaaS platform"
+  },
+  "morphle-labs": {
+    "primary_category": "AI Automation",
+    "is_software_product": false,
+    "reason": "Hardware and AI automation combination"
+  },
+  "zeo-route-planner": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS platform for route optimization"
+  },
+  "hiration": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS product for job seekers and recruiters"
+  },
+  "anatomic": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Data collection and AI research"
+  },
+  "volopay": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Core product is a spend management platform"
+  },
+  "explorex": {
+    "primary_category": "Other",
+    "is_software_product": true,
+    "reason": "No core AI/ML, GenAI/LLM, SaaS, DevTools/Infra, or AI Automation"
+  },
+  "cradle": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "B2B payments network and software platform"
+  },
+  "wareiq": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Software and DevOps tools for logistics"
+  },
+  "decentro": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "API Platform for Banking Integrations"
+  },
+  "medpiper-technologies-inc": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Technology-driven insurance and risk infrastructure"
+  },
+  "zuddl": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS platform for event management"
+  },
+  "rocketsdr": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-native sales outreach platform"
+  },
+  "gromo": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Tech-enabled SaaS platform for financial agents"
+  },
+  "flux-auto": {
+    "primary_category": "AI Automation",
+    "is_software_product": true,
+    "reason": "AI-driven automation of material movement"
+  },
+  "weekday": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven talent sourcing and recruitment automation"
+  },
+  "pragmatic-leaders-ankai-inc": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-powered corporate training solution"
+  },
+  "cashbook": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "UPI wallets and expense management software"
+  },
+  "kodo": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Corporate card & spend management platform"
+  },
+  "gimbooks": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "GimBooks offers a cloud-based and mobile-first platform for bookkeeping and business management."
+  },
+  "zingbus": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Aggregates small bus companies and optimizes schedules and pricing"
+  },
+  "codingal": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevTools/Infra"
+  },
+  "zoko": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Integrates WhatsApp for e-commerce"
+  },
+  "reclaim-protocol": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "AI and DevTools/Infra"
+  },
+  "redcliffe-lifetech": {
+    "primary_category": "Other",
+    "is_software_product": false,
+    "reason": "No software/AI is the core product"
+  },
+  "businessonbot": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Core product is a SaaS solution for user acquisition and selling on WhatsApp"
+  },
+  "karbon-card": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS-based corporate card and payment solutions"
+  },
+  "kalam-labs": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": false,
+    "reason": "No software or AI core product"
+  },
+  "koshex": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Core product is a fintech platform with automation and data-driven insights"
+  },
+  "coulomb-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI/ML technologies are central to the predictive analytics and real-time monitoring solutions"
+  },
+  "odwen": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS-based marketplace and warehouse management platform"
+  },
+  "salarybook": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Core product is a SaaS solution for payroll and employee management"
+  },
+  "rivia-ai": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevTools/Infra is the most appropriate category for a platform that provides tools for marketing and sales teams to create and distribute interactive product demos."
+  },
+  "advantage-club": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Main product is a SaaS platform for employee engagement"
+  },
+  "swipe-2": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI Assistant and SaaS nature"
+  },
+  "neodocs": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI for image processing and result generation"
+  },
+  "appx": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS platform for app development and monetization"
+  },
+  "salarybox": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Payroll management software"
+  },
+  "spark-studio": {
+    "primary_category": "GenAI/LLM",
+    "is_software_product": true,
+    "reason": "Generative AI and LLM technologies"
+  },
+  "writesonic": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Generates and tracks AI visibility across platforms"
+  },
+  "stownest": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Software-based storage management and customer service platform"
+  },
+  "apollo-3": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Payments & Loyalty Infrastructure is a software solution"
+  },
+  "inferedge": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI solutions for investment firms"
+  },
+  "mysivi": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-powered English learning app"
+  },
+  "fieldproxy": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-native field service management software"
+  },
+  "rdash": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-powered construction management"
+  },
+  "national-finance-olympiad": {
+    "primary_category": "Other",
+    "is_software_product": true,
+    "reason": "No software/AI is the core product"
+  },
+  "redbrick-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI/ML core product"
+  },
+  "salt": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Digital-first and automated end-to-end platform"
+  },
+  "spadeworks": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven SaaS product for trade businesses"
+  },
+  "kaagaz": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Primary product is a SaaS solution for Indian businesses"
+  },
+  "better-opinions": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Uses AI for prediction market and user insights"
+  },
+  "clinikally": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI/ML for treatment plans and personalized care"
+  },
+  "craze": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven video creation platform"
+  },
+  "ethosx": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevOps tools and infrastructure for blockchain and decentralized finance"
+  },
+  "raven": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI assistants for manufacturing operations"
+  },
+  "gullak-money": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Automates savings and investments"
+  },
+  "slidely-ai": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "AI integration within PowerPoint development tools"
+  },
+  "100x": {
+    "primary_category": "GenAI/LLM",
+    "is_software_product": true,
+    "reason": "GenAI/LLM technology used for AI Agents"
+  },
+  "peoplebox": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is an AI-native talent platform"
+  },
+  "maya-labs": {
+    "primary_category": "GenAI/LLM",
+    "is_software_product": true,
+    "reason": "Generative AI and LLM focus on creating AI models that can generate or answer questions, aligning with the self-programming machines described."
+  },
+  "compup": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "CompUp provides a SaaS solution for companies to optimize their people spend based on real-time market data."
+  },
+  "primevault": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Combines multiple services into a SaaS platform"
+  },
+  "sculpt": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven process optimization for manufacturing"
+  },
+  "flatx": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "AI-Powered Rental Platform"
+  },
+  "landeed": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI/ML core technology for property intelligence"
+  },
+  "cone": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Unified accounting workflows and client engagement"
+  },
+  "drdroid": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "AI/ML and DevTools/Infra"
+  },
+  "floworks": {
+    "primary_category": "GenAI/LLM",
+    "is_software_product": true,
+    "reason": "Generative AI and LLM technologies used in AI SDR"
+  },
+  "shortloop": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Generative AI for phone agents"
+  },
+  "clickpe": {
+    "primary_category": "Other",
+    "is_software_product": false,
+    "reason": "Non-software product"
+  },
+  "superkalam": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-Powered Learning Platform"
+  },
+  "clueso": {
+    "primary_category": "GenAI/LLM",
+    "is_software_product": true,
+    "reason": "Generative AI and LLM technologies are central to Clueso's video and documentation generation capabilities."
+  },
+  "retape": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven workflow automation and management"
+  },
+  "superapi": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevTools/Infra is the closest fit for a gateway that programmatically manages APIs."
+  },
+  "heysol": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "Self-hostable and Developer Tools"
+  },
+  "infinity": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Infinity provides a software platform for cross-border banking and payments services."
+  },
+  "solari-ai": {
+    "primary_category": "DevTools/Infra",
+    "is_software_product": true,
+    "reason": "DevTools/Infra"
+  },
+  "xpay": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS solution for SaaS businesses"
+  },
+  "surebright": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "Embeddable SaaS platform for e-commerce merchants"
+  },
+  "rowboat-labs": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI-driven productivity tool"
+  },
+  "optifye-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI cameras for workforce monitoring"
+  },
+  "frekil": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Uses AI for real-world evidence generation"
+  },
+  "bolna-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is AI/ML for voice AI orchestration"
+  },
+  "redapto": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is AI-driven real-time context and orchestration"
+  },
+  "efficient-computation-inc": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Focus on reinforcement learning and AI technology"
+  },
+  "ramain": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI and automation are core components of the product"
+  },
+  "cardboard": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI video editor and processing"
+  },
+  "ressl-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Core product is AI/ML technology for autonomous agents"
+  },
+  "lab0": {
+    "primary_category": "AI Automation",
+    "is_software_product": true,
+    "reason": "AI-driven automation of ERP implementations"
+  },
+  "waybill": {
+    "primary_category": "SaaS",
+    "is_software_product": true,
+    "reason": "SaaS solution for procurement and inventory management"
+  },
+  "adalat-ai": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "AI OS transforming courts"
+  },
+  "kailash-labs": {
+    "primary_category": "AI/ML",
+    "is_software_product": true,
+    "reason": "Focuses on AI/ML for video processing"
+  }
+}

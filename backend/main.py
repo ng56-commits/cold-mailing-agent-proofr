@@ -32,6 +32,9 @@ app = FastAPI(title="Cold-Mailing Agent API", lifespan=lifespan)
 from backend.matching import router as matching_router
 app.include_router(matching_router)
 
+from backend.emails import router as emails_router
+app.include_router(emails_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173"],

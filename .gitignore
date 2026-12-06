@@ -10,3 +10,6 @@ dist/
 data/sample_cv.pdf
 
 data/private/
+
+node_modules/
+frontend/dist/

@@ -20,7 +20,7 @@ and tracks outreach status. Deadline: Mon 7 Dec 2026, 6 PM IST.
 
 \- LLM: Ollama at http://localhost:11434, model from env OLLAMA\_MODEL
 
-&#x20; (default qwen2.5:3b). Embeddings: sentence-transformers (all-MiniLM-L6-v2).
+&#x20; (default qwen2.5:3b). Embeddings: Ollama model nomic-embed-text via /api/embeddings.
 
 \- NEVER commit secrets. Use .env (gitignored) and commit .env.example.
 

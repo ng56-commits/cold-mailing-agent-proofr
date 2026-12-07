@@ -70,5 +70,88 @@
       "platform for deploying and governing ML and GenAI applications"
     ],
     "interests": []
+  },
+  "Maitreya Wagh||Bolna AI": {
+    "college": "IIT Delhi",
+    "past_companies": [
+      "Bain & Company",
+      "Datamuni",
+      "Probo"
+    ],
+    "skills": [],
+    "interests": []
+  },
+  "Prateek Sachan||Bolna AI": {
+    "college": "IIT Delhi",
+    "past_companies": [
+      "Zomato",
+      "Tata 1MG",
+      "BrowserStack",
+      "Atlassian"
+    ],
+    "skills": [],
+    "interests": []
+  },
+  "Vijay Rayapati||Atomicwork": {
+    "college": "Osmania University",
+    "past_companies": [
+      "Minjar",
+      "Nutanix"
+    ],
+    "skills": [
+      "cloud management",
+      "AI-native employee support and IT service software"
+    ],
+    "interests": []
+  },
+  "Vishnu Subramanian||Jarvislabs": {
+    "college": null,
+    "past_companies": [
+      "Wipro",
+      "Happiest Minds",
+      "Affine",
+      "a travel startup"
+    ],
+    "skills": [
+      "deep learning",
+      "Kaggle expert"
+    ],
+    "interests": []
+  },
+  "Vishal Virani||DhiWise": {
+    "college": null,
+    "past_companies": [
+      "Coruscate Solutions"
+    ],
+    "skills": [],
+    "interests": []
+  },
+  "Sharad Sanghi||Neysa": {
+    "college": "Columbia Engineering",
+    "past_companies": [
+      "Netmagic Solutions",
+      "NTT India"
+    ],
+    "skills": [
+      "Leadership",
+      "Cloud infrastructure",
+      "Data centers",
+      "AI cloud",
+      "GPU infrastructure"
+    ],
+    "interests": [
+      "Technology",
+      "Cloud computing",
+      "Data centers",
+      "AI"
+    ]
+  },
+  "Adit Jain||Leena AI": {
+    "college": "IIT Delhi",
+    "past_companies": [
+      "Chatteron"
+    ],
+    "skills": [],
+    "interests": []
   }
 }
